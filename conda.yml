@@ -1,0 +1,26 @@
+name: olist-ml-env 
+channels: 
+  - conda-forge 
+  - defaults 
+dependencies: 
+  - python=3.10 
+  - pip                       # IMPORTANT : pip doit être listé ici 
+  - pip: 
+    - marshmallow<3.20.0      # fix critique — incompatibilité azure-ai-ml 
+    - azure-ai-ml==1.12.0     # version compatible avec CommandComponent 
+    - azure-identity==1.15.0 
+    - azureml-mlflow==1.54.0 
+    - azureml-inference-server-http==0.8.0
+    - scikit-learn==1.3.2 
+    - xgboost==2.0.0 
+    - lightgbm==4.1.0 
+    - pandas==2.1.0 
+    - numpy==1.24.4 
+    - matplotlib==3.8.0 
+    - seaborn==0.13.0 
+    - mlflow==2.8.0 
+    - joblib==1.3.2 
+    - setuptools==70.0.0               # requis pour pkg_resources 
+    - python-dotenv==1.0.0 
+    - ipykernel==6.26.0 
+    - notebook==7.0.6 
